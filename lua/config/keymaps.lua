@@ -22,3 +22,13 @@ vim.keymap.set("n", "<leader>a", "<cmd>AerialToggle!<CR>")
 -- Jump forwards/backwards with '{' and '}'
 vim.keymap.set("n", "{", "<cmd>AerialPrev<CR>")
 vim.keymap.set("n", "}", "<cmd>AerialNext<CR>")
+
+-- omp
+vim.keymap.set("n", "<leader>o", function()
+  Snacks.terminal.toggle("omp", {
+    win = {
+      position = "right",
+      width = 0.4,
+    },
+  })
+end, { desc = "Toggle Oh My Pi" })
